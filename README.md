@@ -1,33 +1,9 @@
 # Data Science Portfolio
 
-This repository hosts my personal data science portfolio website, published via **GitHub Pages**.
+[Open the live portfolio](https://mc648131.github.io/data-science-portfolio/)
 
-## Live Website
+This portfolio presents my technical skills and data science work as a graduate student at the University of Macau. The featured project examines daily returns, volatility, and drawdown in the CSI 300 Index from 2021 through 2025.
 
-🔗 **(https://github.com/mc648131/data-science-portfolio)**
+[CSI 300 analysis code, notebook, figures, and documentation](https://github.com/mc648131/data-science-project)
 
-## About
-
-This portfolio showcases my data science projects, technical skills, and background as a Data Science & FinTech graduate student at the University of Macau.
-
-## Structure
-
-```
-data-science-portfolio/
-├── README.md
-└── index.md          # GitHub Pages entry file (homepage)
-```
-
-## How It Works
-
-This site is built using **GitHub Pages** with Jekyll (default Markdown rendering):
-
-1. Push `index.md` to the `main` branch root folder.
-2. Go to **Settings → Pages**.
-3. Under *Build and deployment*, select **Deploy from a branch**.
-4. Choose branch: `main` / folder: `(root)`.
-5. Save and wait 1–2 minutes for the site to deploy.
-
-## Featured Projects
-
-- **[CSI 300 Index Return Analysis](https://github.com/[your-github-username]/data-science-project)** — Statistical analysis of Chinese equity market returns, volatility, and fat-tail behavior.
+GitHub Pages publishes `index.md` from the root of `main`.
